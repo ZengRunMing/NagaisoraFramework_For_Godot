@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "附加进程调试": {
+      "commandName": "Executable",
+      "executablePath": "F:\\Godot\\Export\\NagaisoraFramework Demo\\WIN64\\NagaisoraFramework Demo.console.exe",
+      "commandLineArgs": "--path,--verbose",
+      "workingDirectory": ".",
+      "nativeDebugging": true
+    }
+  }
+}

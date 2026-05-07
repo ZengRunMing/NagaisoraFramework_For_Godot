@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://dhpu6x687fdan"]
+
+[ext_resource type="Texture2D" uid="uid://b48qo33aa6xte" path="res://Texture/enemy.png" id="1_3x2dx"]
+[ext_resource type="Script" uid="uid://cyhjc88yvxg8a" path="res://Nagaisora Framework/STGSystem/STGControler.cs" id="1_c1yal"]
+[ext_resource type="PackedScene" uid="uid://c6861pt0xrbrh" path="res://Scenes/TestBackground.tscn" id="2_p2ele"]
+[ext_resource type="Texture2D" uid="uid://0s1uks5yfrd2" path="res://Texture/WaterCircle.png" id="3_6a372"]
+[ext_resource type="Script" uid="uid://cp1nmonhteyqc" path="res://Nagaisora Framework/STGSystem/STGEntity.cs" id="3_jfp7n"]
+[ext_resource type="Script" uid="uid://cjknabm6wokx4" path="res://Nagaisora Framework/STGSystem/ECSComponent/STGComponent.cs" id="4_3vfnd"]
+
+[sub_resource type="Environment" id="Environment_6a372"]
+background_energy_multiplier = 0.0
+ambient_light_source = 1
+reflected_light_source = 1
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_c1yal"]
+viewport_path = NodePath("CanvasViewport")
+
+[sub_resource type="Environment" id="Environment_c1yal"]
+background_mode = 1
+ambient_light_source = 1
+reflected_light_source = 1
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_vajvi"]
+viewport_path = NodePath("BackgroundViewport")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_vajvi"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jfp7n"]
+roughness_texture = ExtResource("3_6a372")
+
+[sub_resource type="PointMesh" id="PointMesh_3vfnd"]
+material = SubResource("StandardMaterial3D_jfp7n")
+
+[node name="STGControler" type="Node3D" unique_id=827109279 node_paths=PackedStringArray("OutputViewport", "CanvasViewport", "BackgroundViewport", "CanvasCamera", "MainCamera", "BackgroundImage", "OutputImage", "MainCanvas")]
+script = ExtResource("1_c1yal")
+OutputViewport = NodePath("OutputViewport")
+CanvasViewport = NodePath("CanvasViewport")
+BackgroundViewport = NodePath("BackgroundViewport")
+CanvasCamera = NodePath("CanvasViewport/CanvasCamera")
+MainCamera = NodePath("OutputViewport/MainCamera")
+BackgroundImage = NodePath("CanvasViewport/BackgroundImage")
+OutputImage = NodePath("OutputViewport/OutputImage")
+MainCanvas = NodePath("CanvasViewport/MainCanvas")
+metadata/_custom_type_script = "uid://cyhjc88yvxg8a"
+
+[node name="OutputViewport" type="SubViewport" parent="." unique_id=721399707]
+handle_input_locally = false
+canvas_cull_mask = 4293918721
+
+[node name="MainCamera" type="Camera3D" parent="OutputViewport" unique_id=712563373]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5)
+cull_mask = 1
+environment = SubResource("Environment_6a372")
+projection = 1
+current = true
+size = 5.13
+near = 0.001
+
+[node name="OutputImage" type="Sprite3D" parent="OutputViewport" unique_id=45229641]
+texture = SubResource("ViewportTexture_c1yal")
+
+[node name="CanvasViewport" type="SubViewport" parent="." unique_id=533533356]
+transparent_bg = true
+handle_input_locally = false
+canvas_cull_mask = 4293918722
+
+[node name="CanvasCamera" type="Camera3D" parent="CanvasViewport" unique_id=467050006]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1)
+cull_mask = 2
+environment = SubResource("Environment_c1yal")
+projection = 1
+current = true
+fov = 37.849285
+size = 5.13
+
+[node name="BackgroundImage" type="Sprite3D" parent="CanvasViewport" unique_id=1831682072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+layers = 2
+texture = SubResource("ViewportTexture_vajvi")
+
+[node name="MainCanvas" type="Node3D" parent="CanvasViewport" unique_id=180115129]
+top_level = true
+
+[node name="Sprite3D" type="Sprite3D" parent="CanvasViewport/MainCanvas" unique_id=299027842]
+layers = 2
+texture = ExtResource("1_3x2dx")
+region_enabled = true
+region_rect = Rect2(0, 320, 32, 32)
+script = ExtResource("3_jfp7n")
+EUIDString = "75 14 EA 5B 5F 71 5E 42 A3 BC FC CC 20 80 4F C8"
+Components = Array[ExtResource("4_3vfnd")]([])
+OriginalScale = Vector3(1, 1, 1)
+ThisTime = 102654
+DirectionVector = Vector2(0, 1)
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="CanvasViewport/MainCanvas" unique_id=719111647]
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_vajvi")
+draw_pass_1 = SubResource("PointMesh_3vfnd")
+
+[node name="BackgroundViewport" type="SubViewport" parent="." unique_id=640525336]
+transparent_bg = true
+handle_input_locally = false
+canvas_cull_mask = 4293918724
+
+[node name="TestBackground" parent="BackgroundViewport" unique_id=480892397 instance=ExtResource("2_p2ele")]

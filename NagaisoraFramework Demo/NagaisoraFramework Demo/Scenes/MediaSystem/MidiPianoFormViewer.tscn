@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://deo1e6fu5qvue"]
+
+[ext_resource type="Script" uid="uid://cmfphiiems2hs" path="res://Nagaisora Framework/MediaSystem/DisplayComponment/MidiPianoFormViewer.cs" id="1_bhs65"]
+[ext_resource type="PackedScene" uid="uid://qokvc8xsbm5g" path="res://Scenes/MediaSystem/MidiPianoChannel.tscn" id="1_l6c2m"]
+
+[node name="MidiPianoFormViewer" type="Control" unique_id=664998334 node_paths=PackedStringArray("MidiPianoChannels")]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 798.0
+offset_bottom = 635.0
+script = ExtResource("1_bhs65")
+MidiPianoChannels = [NodePath("VBoxContainer/MidiPianoChannel"), NodePath("VBoxContainer/MidiPianoChannel2"), NodePath("VBoxContainer/MidiPianoChannel3"), NodePath("VBoxContainer/MidiPianoChannel4"), NodePath("VBoxContainer/MidiPianoChannel5"), NodePath("VBoxContainer/MidiPianoChannel6"), NodePath("VBoxContainer/MidiPianoChannel7"), NodePath("VBoxContainer/MidiPianoChannel8"), NodePath("VBoxContainer/MidiPianoChannel9"), NodePath("VBoxContainer/MidiPianoChannel10"), NodePath("VBoxContainer/MidiPianoChannel11"), NodePath("VBoxContainer/MidiPianoChannel12"), NodePath("VBoxContainer/MidiPianoChannel13"), NodePath("VBoxContainer/MidiPianoChannel14"), NodePath("VBoxContainer/MidiPianoChannel15"), NodePath("VBoxContainer/MidiPianoChannel16")]
+metadata/_custom_type_script = "uid://cmfphiiems2hs"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=973199386]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 5
+
+[node name="MidiPianoChannel" parent="VBoxContainer" unique_id=1556404403 instance=ExtResource("1_l6c2m")]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+
+[node name="MidiPianoChannel2" parent="VBoxContainer" unique_id=847828576 instance=ExtResource("1_l6c2m")]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+ChannelID = 1
+
+[node name="MidiPianoChannel3" parent="VBoxContainer" unique_id=1881565556 instance=ExtResource("1_l6c2m")]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+ChannelID = 2
+
+[node name="MidiPianoChannel4" parent="VBoxContainer" unique_id=2039115122 instance=ExtResource("1_l6c2m")]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+ChannelID = 3
+
+[node name="MidiPianoChannel5" parent="VBoxContainer" unique_id=1202117837 instance=ExtResource("1_l6c2m")]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+ChannelID = 4
+
+[node name="MidiPianoChannel6" parent="VBoxContainer" unique_id=1241861715 instance=ExtResource("1_l6c2m")]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+ChannelID = 5
+
+[node name="MidiPianoChannel7" parent="VBoxContainer" unique_id=243012134 instance=ExtResource("1_l6c2m")]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+ChannelID = 6
+
+[node name="MidiPianoChannel8" parent="VBoxContainer" unique_id=547395313 instance=ExtResource("1_l6c2m")]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+ChannelID = 7
+
+[node name="MidiPianoChannel9" parent="VBoxContainer" unique_id=25540440 instance=ExtResource("1_l6c2m")]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+ChannelID = 8
+
+[node name="MidiPianoChannel10" parent="VBoxContainer" unique_id=663830825 instance=ExtResource("1_l6c2m")]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+ChannelID = 9
+
+[node name="MidiPianoChannel11" parent="VBoxContainer" unique_id=93852639 instance=ExtResource("1_l6c2m")]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+ChannelID = 10
+
+[node name="MidiPianoChannel12" parent="VBoxContainer" unique_id=2050061039 instance=ExtResource("1_l6c2m")]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+ChannelID = 11
+
+[node name="MidiPianoChannel13" parent="VBoxContainer" unique_id=926564478 instance=ExtResource("1_l6c2m")]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+ChannelID = 12
+
+[node name="MidiPianoChannel14" parent="VBoxContainer" unique_id=1894361253 instance=ExtResource("1_l6c2m")]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+ChannelID = 13
+
+[node name="MidiPianoChannel15" parent="VBoxContainer" unique_id=1339364468 instance=ExtResource("1_l6c2m")]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+ChannelID = 14
+
+[node name="MidiPianoChannel16" parent="VBoxContainer" unique_id=1206219184 instance=ExtResource("1_l6c2m")]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+ChannelID = 15

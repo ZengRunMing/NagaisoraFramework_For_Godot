@@ -1,0 +1,6 @@
+Export/
+bin/
+obj/
+
+.vs/
+.vscode/

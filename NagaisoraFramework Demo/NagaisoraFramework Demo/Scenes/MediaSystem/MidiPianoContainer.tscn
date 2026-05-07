@@ -1,0 +1,1175 @@
+[gd_scene format=3 uid="uid://bnybjn21nxl3q"]
+
+[ext_resource type="Script" uid="uid://dy5jseysfnw1k" path="res://Nagaisora Framework/MediaSystem/DisplayComponment/MidiPianoContainer.cs" id="1_y322w"]
+
+[node name="MidiPianoContainer" type="HBoxContainer" unique_id=2146443614 node_paths=PackedStringArray("NoteKeys")]
+physics_interpolation_mode = 0
+offset_right = 748.0
+offset_bottom = 35.0
+theme_override_constants/separation = 2
+script = ExtResource("1_y322w")
+NoteKeys = [NodePath("-1/C"), NodePath("-1/C2"), NodePath("-1/D"), NodePath("-1/D2"), NodePath("-1/E"), NodePath("-1/F"), NodePath("-1/F2"), NodePath("-1/G"), NodePath("-1/G2"), NodePath("-1/A"), NodePath("-1/A2"), NodePath("-1/B"), NodePath("0/C"), NodePath("0/C2"), NodePath("0/D"), NodePath("0/D2"), NodePath("0/E"), NodePath("0/F"), NodePath("0/F2"), NodePath("0/G"), NodePath("0/G2"), NodePath("0/A"), NodePath("0/A2"), NodePath("0/B"), NodePath("1/C"), NodePath("1/C2"), NodePath("1/D"), NodePath("1/D2"), NodePath("1/E"), NodePath("1/F"), NodePath("1/F2"), NodePath("1/G"), NodePath("1/G2"), NodePath("1/A"), NodePath("1/A2"), NodePath("1/B"), NodePath("2/C"), NodePath("2/C2"), NodePath("2/D"), NodePath("2/D2"), NodePath("2/E"), NodePath("2/F"), NodePath("2/F2"), NodePath("2/G"), NodePath("2/G2"), NodePath("2/A"), NodePath("2/A2"), NodePath("2/B"), NodePath("3/C"), NodePath("3/C2"), NodePath("3/D"), NodePath("3/D2"), NodePath("3/E"), NodePath("3/F"), NodePath("3/F2"), NodePath("3/G"), NodePath("3/G2"), NodePath("3/A"), NodePath("3/A2"), NodePath("3/B"), NodePath("4/C"), NodePath("4/C2"), NodePath("4/D"), NodePath("4/D2"), NodePath("4/E"), NodePath("4/F"), NodePath("4/F2"), NodePath("4/G"), NodePath("4/G2"), NodePath("4/A"), NodePath("4/A2"), NodePath("4/B"), NodePath("5/C"), NodePath("5/C2"), NodePath("5/D"), NodePath("5/D2"), NodePath("5/E"), NodePath("5/F"), NodePath("5/F2"), NodePath("5/G"), NodePath("5/G2"), NodePath("5/A"), NodePath("5/A2"), NodePath("5/B"), NodePath("6/C"), NodePath("6/C2"), NodePath("6/D"), NodePath("6/D2"), NodePath("6/E"), NodePath("6/F"), NodePath("6/F2"), NodePath("6/G"), NodePath("6/G2"), NodePath("6/A"), NodePath("6/A2"), NodePath("6/B"), NodePath("7/C"), NodePath("7/C2"), NodePath("7/D"), NodePath("7/D2"), NodePath("7/E"), NodePath("7/F"), NodePath("7/F2"), NodePath("7/G"), NodePath("7/G2"), NodePath("7/A"), NodePath("7/A2"), NodePath("7/B"), NodePath("8/C"), NodePath("8/C2"), NodePath("8/D"), NodePath("8/D2"), NodePath("8/E"), NodePath("8/F"), NodePath("8/F2"), NodePath("8/G"), NodePath("8/G2"), NodePath("8/A"), NodePath("8/A2"), NodePath("8/B"), NodePath("9/C"), NodePath("9/C2"), NodePath("9/D"), NodePath("9/D2"), NodePath("9/E"), NodePath("9/F"), NodePath("9/F2"), NodePath("9/G")]
+KeyDownColor = Color(0.7294118, 0.80784315, 1, 1)
+
+[node name="-1" type="Control" parent="." unique_id=587464402]
+custom_minimum_size = Vector2(68, 35)
+layout_mode = 2
+
+[node name="C" type="ColorRect" parent="-1" unique_id=1041977233]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_right = 8.0
+grow_vertical = 2
+
+[node name="D" type="ColorRect" parent="-1" unique_id=1683647340]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_right = 18.0
+grow_vertical = 2
+
+[node name="E" type="ColorRect" parent="-1" unique_id=2079478933]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_right = 28.0
+grow_vertical = 2
+
+[node name="F" type="ColorRect" parent="-1" unique_id=160075583]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_right = 38.0
+grow_vertical = 2
+
+[node name="G" type="ColorRect" parent="-1" unique_id=1894406849]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_right = 48.0
+grow_vertical = 2
+
+[node name="A" type="ColorRect" parent="-1" unique_id=1019051683]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 50.0
+offset_right = 58.0
+grow_vertical = 2
+
+[node name="B" type="ColorRect" parent="-1" unique_id=69905210]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 60.0
+offset_right = 68.0
+grow_vertical = 2
+
+[node name="C2" type="ColorRect" parent="-1" unique_id=204956861]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_right = 12.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="D2" type="ColorRect" parent="-1" unique_id=280962414]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_right = 22.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="F2" type="ColorRect" parent="-1" unique_id=11821]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 36.0
+offset_right = 42.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="G2" type="ColorRect" parent="-1" unique_id=1869051337]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 46.0
+offset_right = 52.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="A2" type="ColorRect" parent="-1" unique_id=1624748728]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 56.0
+offset_right = 62.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="0" type="Control" parent="." unique_id=214296727]
+custom_minimum_size = Vector2(68, 35)
+layout_mode = 2
+
+[node name="C" type="ColorRect" parent="0" unique_id=2043457575]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_right = 8.0
+grow_vertical = 2
+
+[node name="D" type="ColorRect" parent="0" unique_id=436405587]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_right = 18.0
+grow_vertical = 2
+
+[node name="E" type="ColorRect" parent="0" unique_id=421130631]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_right = 28.0
+grow_vertical = 2
+
+[node name="F" type="ColorRect" parent="0" unique_id=898571361]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_right = 38.0
+grow_vertical = 2
+
+[node name="G" type="ColorRect" parent="0" unique_id=1257005790]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_right = 48.0
+grow_vertical = 2
+
+[node name="A" type="ColorRect" parent="0" unique_id=1771823290]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 50.0
+offset_right = 58.0
+grow_vertical = 2
+
+[node name="B" type="ColorRect" parent="0" unique_id=481788753]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 60.0
+offset_right = 68.0
+grow_vertical = 2
+
+[node name="C2" type="ColorRect" parent="0" unique_id=953006581]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_right = 12.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="D2" type="ColorRect" parent="0" unique_id=2035145461]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_right = 22.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="F2" type="ColorRect" parent="0" unique_id=2095302509]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 36.0
+offset_right = 42.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="G2" type="ColorRect" parent="0" unique_id=887759497]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 46.0
+offset_right = 52.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="A2" type="ColorRect" parent="0" unique_id=691712980]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 56.0
+offset_right = 62.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="1" type="Control" parent="." unique_id=111527916]
+custom_minimum_size = Vector2(68, 35)
+layout_mode = 2
+
+[node name="C" type="ColorRect" parent="1" unique_id=1894035416]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_right = 8.0
+grow_vertical = 2
+
+[node name="D" type="ColorRect" parent="1" unique_id=1763938735]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_right = 18.0
+grow_vertical = 2
+
+[node name="E" type="ColorRect" parent="1" unique_id=1494184082]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_right = 28.0
+grow_vertical = 2
+
+[node name="F" type="ColorRect" parent="1" unique_id=2031078897]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_right = 38.0
+grow_vertical = 2
+
+[node name="G" type="ColorRect" parent="1" unique_id=504751052]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_right = 48.0
+grow_vertical = 2
+
+[node name="A" type="ColorRect" parent="1" unique_id=540898192]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 50.0
+offset_right = 58.0
+grow_vertical = 2
+
+[node name="B" type="ColorRect" parent="1" unique_id=1809752886]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 60.0
+offset_right = 68.0
+grow_vertical = 2
+
+[node name="C2" type="ColorRect" parent="1" unique_id=332626299]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_right = 12.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="D2" type="ColorRect" parent="1" unique_id=1543566977]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_right = 22.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="F2" type="ColorRect" parent="1" unique_id=257684896]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 36.0
+offset_right = 42.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="G2" type="ColorRect" parent="1" unique_id=1419951317]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 46.0
+offset_right = 52.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="A2" type="ColorRect" parent="1" unique_id=337885925]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 56.0
+offset_right = 62.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="2" type="Control" parent="." unique_id=589266089]
+custom_minimum_size = Vector2(68, 35)
+layout_mode = 2
+
+[node name="C" type="ColorRect" parent="2" unique_id=1859001516]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_right = 8.0
+grow_vertical = 2
+
+[node name="D" type="ColorRect" parent="2" unique_id=1901911728]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_right = 18.0
+grow_vertical = 2
+
+[node name="E" type="ColorRect" parent="2" unique_id=1889926213]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_right = 28.0
+grow_vertical = 2
+
+[node name="F" type="ColorRect" parent="2" unique_id=798179252]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_right = 38.0
+grow_vertical = 2
+
+[node name="G" type="ColorRect" parent="2" unique_id=1452566146]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_right = 48.0
+grow_vertical = 2
+
+[node name="A" type="ColorRect" parent="2" unique_id=341136585]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 50.0
+offset_right = 58.0
+grow_vertical = 2
+
+[node name="B" type="ColorRect" parent="2" unique_id=41599931]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 60.0
+offset_right = 68.0
+grow_vertical = 2
+
+[node name="C2" type="ColorRect" parent="2" unique_id=1291278688]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_right = 12.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="D2" type="ColorRect" parent="2" unique_id=224026644]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_right = 22.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="F2" type="ColorRect" parent="2" unique_id=39485959]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 36.0
+offset_right = 42.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="G2" type="ColorRect" parent="2" unique_id=1380845243]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 46.0
+offset_right = 52.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="A2" type="ColorRect" parent="2" unique_id=1554523967]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 56.0
+offset_right = 62.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="3" type="Control" parent="." unique_id=1738145615]
+custom_minimum_size = Vector2(68, 35)
+layout_mode = 2
+
+[node name="C" type="ColorRect" parent="3" unique_id=1295214196]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_right = 8.0
+grow_vertical = 2
+
+[node name="D" type="ColorRect" parent="3" unique_id=1377401218]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_right = 18.0
+grow_vertical = 2
+
+[node name="E" type="ColorRect" parent="3" unique_id=305087560]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_right = 28.0
+grow_vertical = 2
+
+[node name="F" type="ColorRect" parent="3" unique_id=1954651827]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_right = 38.0
+grow_vertical = 2
+
+[node name="G" type="ColorRect" parent="3" unique_id=1933089317]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_right = 48.0
+grow_vertical = 2
+
+[node name="A" type="ColorRect" parent="3" unique_id=723830731]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 50.0
+offset_right = 58.0
+grow_vertical = 2
+
+[node name="B" type="ColorRect" parent="3" unique_id=1661234310]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 60.0
+offset_right = 68.0
+grow_vertical = 2
+
+[node name="C2" type="ColorRect" parent="3" unique_id=833278960]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_right = 12.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="D2" type="ColorRect" parent="3" unique_id=1075696661]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_right = 22.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="F2" type="ColorRect" parent="3" unique_id=1639922898]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 36.0
+offset_right = 42.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="G2" type="ColorRect" parent="3" unique_id=1635754488]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 46.0
+offset_right = 52.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="A2" type="ColorRect" parent="3" unique_id=1077348327]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 56.0
+offset_right = 62.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="4" type="Control" parent="." unique_id=381268874]
+custom_minimum_size = Vector2(68, 35)
+layout_mode = 2
+
+[node name="C" type="ColorRect" parent="4" unique_id=946708963]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_right = 8.0
+grow_vertical = 2
+
+[node name="D" type="ColorRect" parent="4" unique_id=1546507692]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_right = 18.0
+grow_vertical = 2
+
+[node name="E" type="ColorRect" parent="4" unique_id=1731868253]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_right = 28.0
+grow_vertical = 2
+
+[node name="F" type="ColorRect" parent="4" unique_id=318683160]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_right = 38.0
+grow_vertical = 2
+
+[node name="G" type="ColorRect" parent="4" unique_id=1472726250]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_right = 48.0
+grow_vertical = 2
+
+[node name="A" type="ColorRect" parent="4" unique_id=1676973325]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 50.0
+offset_right = 58.0
+grow_vertical = 2
+
+[node name="B" type="ColorRect" parent="4" unique_id=1350209359]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 60.0
+offset_right = 68.0
+grow_vertical = 2
+
+[node name="C2" type="ColorRect" parent="4" unique_id=990988876]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_right = 12.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="D2" type="ColorRect" parent="4" unique_id=951213940]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_right = 22.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="F2" type="ColorRect" parent="4" unique_id=817017544]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 36.0
+offset_right = 42.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="G2" type="ColorRect" parent="4" unique_id=1721244032]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 46.0
+offset_right = 52.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="A2" type="ColorRect" parent="4" unique_id=812158675]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 56.0
+offset_right = 62.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="5" type="Control" parent="." unique_id=1176645479]
+custom_minimum_size = Vector2(68, 35)
+layout_mode = 2
+
+[node name="C" type="ColorRect" parent="5" unique_id=700210634]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_right = 8.0
+grow_vertical = 2
+
+[node name="D" type="ColorRect" parent="5" unique_id=737243966]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_right = 18.0
+grow_vertical = 2
+
+[node name="E" type="ColorRect" parent="5" unique_id=1662664691]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_right = 28.0
+grow_vertical = 2
+
+[node name="F" type="ColorRect" parent="5" unique_id=1728150215]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_right = 38.0
+grow_vertical = 2
+
+[node name="G" type="ColorRect" parent="5" unique_id=2124968119]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_right = 48.0
+grow_vertical = 2
+
+[node name="A" type="ColorRect" parent="5" unique_id=848834084]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 50.0
+offset_right = 58.0
+grow_vertical = 2
+
+[node name="B" type="ColorRect" parent="5" unique_id=872332170]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 60.0
+offset_right = 68.0
+grow_vertical = 2
+
+[node name="C2" type="ColorRect" parent="5" unique_id=889173486]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_right = 12.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="D2" type="ColorRect" parent="5" unique_id=1535740238]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_right = 22.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="F2" type="ColorRect" parent="5" unique_id=1094333706]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 36.0
+offset_right = 42.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="G2" type="ColorRect" parent="5" unique_id=1959479953]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 46.0
+offset_right = 52.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="A2" type="ColorRect" parent="5" unique_id=982769518]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 56.0
+offset_right = 62.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="6" type="Control" parent="." unique_id=255879597]
+custom_minimum_size = Vector2(68, 35)
+layout_mode = 2
+
+[node name="C" type="ColorRect" parent="6" unique_id=1798257980]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_right = 8.0
+grow_vertical = 2
+
+[node name="D" type="ColorRect" parent="6" unique_id=2012860486]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_right = 18.0
+grow_vertical = 2
+
+[node name="E" type="ColorRect" parent="6" unique_id=29107203]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_right = 28.0
+grow_vertical = 2
+
+[node name="F" type="ColorRect" parent="6" unique_id=953018001]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_right = 38.0
+grow_vertical = 2
+
+[node name="G" type="ColorRect" parent="6" unique_id=832375124]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_right = 48.0
+grow_vertical = 2
+
+[node name="A" type="ColorRect" parent="6" unique_id=2071909831]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 50.0
+offset_right = 58.0
+grow_vertical = 2
+
+[node name="B" type="ColorRect" parent="6" unique_id=212368378]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 60.0
+offset_right = 68.0
+grow_vertical = 2
+
+[node name="C2" type="ColorRect" parent="6" unique_id=185804349]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_right = 12.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="D2" type="ColorRect" parent="6" unique_id=757678730]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_right = 22.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="F2" type="ColorRect" parent="6" unique_id=1849447104]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 36.0
+offset_right = 42.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="G2" type="ColorRect" parent="6" unique_id=1740903119]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 46.0
+offset_right = 52.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="A2" type="ColorRect" parent="6" unique_id=461067068]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 56.0
+offset_right = 62.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="7" type="Control" parent="." unique_id=780009645]
+custom_minimum_size = Vector2(68, 35)
+layout_mode = 2
+
+[node name="C" type="ColorRect" parent="7" unique_id=1700473507]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_right = 8.0
+grow_vertical = 2
+
+[node name="D" type="ColorRect" parent="7" unique_id=1312243954]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_right = 18.0
+grow_vertical = 2
+
+[node name="E" type="ColorRect" parent="7" unique_id=1068247808]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_right = 28.0
+grow_vertical = 2
+
+[node name="F" type="ColorRect" parent="7" unique_id=386006101]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_right = 38.0
+grow_vertical = 2
+
+[node name="G" type="ColorRect" parent="7" unique_id=1149033949]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_right = 48.0
+grow_vertical = 2
+
+[node name="A" type="ColorRect" parent="7" unique_id=117002641]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 50.0
+offset_right = 58.0
+grow_vertical = 2
+
+[node name="B" type="ColorRect" parent="7" unique_id=621306643]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 60.0
+offset_right = 68.0
+grow_vertical = 2
+
+[node name="C2" type="ColorRect" parent="7" unique_id=1664154155]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_right = 12.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="D2" type="ColorRect" parent="7" unique_id=967702425]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_right = 22.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="F2" type="ColorRect" parent="7" unique_id=1889630336]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 36.0
+offset_right = 42.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="G2" type="ColorRect" parent="7" unique_id=1158442151]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 46.0
+offset_right = 52.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="A2" type="ColorRect" parent="7" unique_id=1419050470]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 56.0
+offset_right = 62.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="8" type="Control" parent="." unique_id=1660725821]
+custom_minimum_size = Vector2(68, 35)
+layout_mode = 2
+
+[node name="C" type="ColorRect" parent="8" unique_id=812326833]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_right = 8.0
+grow_vertical = 2
+
+[node name="D" type="ColorRect" parent="8" unique_id=720185920]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_right = 18.0
+grow_vertical = 2
+
+[node name="E" type="ColorRect" parent="8" unique_id=1537860962]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_right = 28.0
+grow_vertical = 2
+
+[node name="F" type="ColorRect" parent="8" unique_id=151327021]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_right = 38.0
+grow_vertical = 2
+
+[node name="G" type="ColorRect" parent="8" unique_id=757165246]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_right = 48.0
+grow_vertical = 2
+
+[node name="A" type="ColorRect" parent="8" unique_id=1765361432]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 50.0
+offset_right = 58.0
+grow_vertical = 2
+
+[node name="B" type="ColorRect" parent="8" unique_id=223335827]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 60.0
+offset_right = 68.0
+grow_vertical = 2
+
+[node name="C2" type="ColorRect" parent="8" unique_id=207670688]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_right = 12.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="D2" type="ColorRect" parent="8" unique_id=854175681]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_right = 22.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="F2" type="ColorRect" parent="8" unique_id=258026076]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 36.0
+offset_right = 42.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="G2" type="ColorRect" parent="8" unique_id=862058472]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 46.0
+offset_right = 52.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="A2" type="ColorRect" parent="8" unique_id=1039244289]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 56.0
+offset_right = 62.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="9" type="Control" parent="." unique_id=874519990]
+custom_minimum_size = Vector2(48, 35)
+layout_mode = 2
+
+[node name="C" type="ColorRect" parent="9" unique_id=1438287155]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_right = 8.0
+grow_vertical = 2
+
+[node name="D" type="ColorRect" parent="9" unique_id=1035265502]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_right = 18.0
+grow_vertical = 2
+
+[node name="E" type="ColorRect" parent="9" unique_id=1919137346]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_right = 28.0
+grow_vertical = 2
+
+[node name="F" type="ColorRect" parent="9" unique_id=230901837]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_right = 38.0
+grow_vertical = 2
+
+[node name="G" type="ColorRect" parent="9" unique_id=1776546944]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_right = 48.0
+grow_vertical = 2
+
+[node name="C2" type="ColorRect" parent="9" unique_id=82062874]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_right = 12.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="D2" type="ColorRect" parent="9" unique_id=1903194746]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_right = 22.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="F2" type="ColorRect" parent="9" unique_id=1320005141]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 36.0
+offset_right = 42.0
+offset_bottom = -15.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)

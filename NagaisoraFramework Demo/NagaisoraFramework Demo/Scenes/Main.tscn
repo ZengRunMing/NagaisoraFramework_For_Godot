@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://ddipoevf2frhw"]
+
+[ext_resource type="PackedScene" uid="uid://ciwk7al5kaw6i" path="res://Nagaisora Framework/MediaSystem/BGMControler.tscn" id="2_idj7w"]
+[ext_resource type="PackedScene" uid="uid://k23wptcnlo8a" path="res://Nagaisora Framework/MediaSystem/SoundEffectControler.tscn" id="3_rgh2o"]
+[ext_resource type="Script" uid="uid://ce4hy0owb58cv" path="res://Script/Test.cs" id="4_pbw6q"]
+[ext_resource type="Script" uid="uid://bfwnvd6dcnh0s" path="res://Nagaisora Framework/BootLoader.cs" id="6_jw32o"]
+[ext_resource type="PackedScene" uid="uid://deo1e6fu5qvue" path="res://Scenes/MediaSystem/MidiPianoFormViewer.tscn" id="6_v1gob"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pbw6q"]
+bg_color = Color(0.18162575, 0.2079565, 0.2989829, 1)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_pbw6q"]
+viewport_path = NodePath("MidiPianoFormViewerPort")
+
+[node name="Control" type="Control" unique_id=2050564088]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel2" type="Panel" parent="." unique_id=1577683788]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_pbw6q")
+
+[node name="MidiPianoFormViewerTexture" type="TextureRect" parent="." unique_id=433880122]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -300.0
+offset_bottom = -220.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("ViewportTexture_pbw6q")
+expand_mode = 1
+
+[node name="BGMControler" parent="." unique_id=146337889 instance=ExtResource("2_idj7w")]
+
+[node name="SoundEffectControler" parent="." unique_id=2085120097 instance=ExtResource("3_rgh2o")]
+
+[node name="Test" type="Node" parent="." unique_id=158143527 node_paths=PackedStringArray("BGMControler", "MidiPianoFormViewer")]
+script = ExtResource("4_pbw6q")
+BGMControler = NodePath("../BGMControler")
+MidiPianoFormViewer = NodePath("../MidiPianoFormViewerPort/MidiPianoFormViewer")
+DeviceName = "CoolSoft MIDIMapper"
+path = "F:\\Godot\\Export\\NagaisoraFramework Demo\\WIN64\\Test.mid"
+metadata/_custom_type_script = "uid://ce4hy0owb58cv"
+
+[node name="Node3D" type="Node3D" parent="Test" unique_id=598166507]
+
+[node name="MidiPianoFormViewerPort" type="SubViewport" parent="." unique_id=1530999489]
+transparent_bg = true
+canvas_item_default_texture_filter = 0
+size = Vector2i(798, 635)
+render_target_clear_mode = 2
+
+[node name="MidiPianoFormViewer" parent="MidiPianoFormViewerPort" unique_id=664998334 instance=ExtResource("6_v1gob")]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 0.0
+offset_bottom = 0.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BootLoader" type="Node" parent="." unique_id=585571450]
+script = ExtResource("6_jw32o")
+metadata/_custom_type_script = "uid://bfwnvd6dcnh0s"

@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://qokvc8xsbm5g"]
+
+[ext_resource type="FontFile" uid="uid://c7d0rkurlnmy1" path="res://Fonts/QUARTZMS.TTF" id="1_ajyiw"]
+[ext_resource type="Script" uid="uid://fhya66otxktq" path="res://Nagaisora Framework/MediaSystem/DisplayComponment/MidiPianoChannel.cs" id="1_q4jn2"]
+[ext_resource type="PackedScene" uid="uid://bnybjn21nxl3q" path="res://Scenes/MediaSystem/MidiPianoContainer.tscn" id="2_q4jn2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_16jcg"]
+bg_color = Color(0, 0, 0, 0.5882353)
+
+[node name="MidiPianoChannel" type="Control" unique_id=1556404403 node_paths=PackedStringArray("ChannelNameLabel", "MidiPianoContainer")]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 798.0
+offset_bottom = 35.0
+script = ExtResource("1_q4jn2")
+ChannelNameLabel = NodePath("Panel/ChannelNameLabel")
+MidiPianoContainer = NodePath("Panel/MidiPianoContainer")
+metadata/_custom_type_script = "uid://fhya66otxktq"
+
+[node name="Panel" type="Panel" parent="." unique_id=1333740499]
+layout_mode = 1
+offset_right = 798.0
+offset_bottom = 35.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_16jcg")
+
+[node name="ChannelNameLabel" type="Label" parent="Panel" unique_id=1033825497]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 50.0
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_ajyiw")
+theme_override_font_sizes/font_size = 12
+text = "CH00"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MidiPianoContainer" parent="Panel" unique_id=2146443614 instance=ExtResource("2_q4jn2")]
+custom_minimum_size = Vector2(748, 35)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 50.0
+offset_right = 0.0
+offset_bottom = 0.0
+grow_horizontal = 2
+grow_vertical = 2

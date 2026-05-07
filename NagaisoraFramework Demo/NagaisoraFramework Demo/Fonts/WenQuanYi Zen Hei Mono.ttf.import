@@ -1,0 +1,36 @@
+[remap]
+
+importer="font_data_dynamic"
+type="FontFile"
+uid="uid://1xfduxp1ojke"
+path="res://.godot/imported/WenQuanYi Zen Hei Mono.ttf-27b1e872e207ca628f8bc5d85d28d8f4.fontdata"
+
+[deps]
+
+source_file="res://Fonts/WenQuanYi Zen Hei Mono.ttf"
+dest_files=["res://.godot/imported/WenQuanYi Zen Hei Mono.ttf-27b1e872e207ca628f8bc5d85d28d8f4.fontdata"]
+
+[params]
+
+Rendering=null
+antialiasing=1
+generate_mipmaps=false
+disable_embedded_bitmaps=true
+multichannel_signed_distance_field=false
+msdf_pixel_range=8
+msdf_size=48
+allow_system_fallback=true
+force_autohinter=false
+modulate_color_glyphs=false
+hinting=1
+subpixel_positioning=4
+keep_rounding_remainders=true
+oversampling=0.0
+Fallbacks=null
+fallbacks=[]
+Compress=null
+compress=true
+preload=[]
+language_support={}
+script_support={}
+opentype_features={}
